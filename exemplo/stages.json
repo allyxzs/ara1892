@@ -1,0 +1,48 @@
+{
+  "pace_km_day": 24,
+  "budget": 400,
+  "stages": [
+    {
+      "name": "Old Mill Bridge",
+      "km": 18,
+      "elevation_m": 240,
+      "lodging_cost": 55,
+      "water": true
+    },
+    {
+      "name": "Stone Chapel",
+      "km": 22,
+      "elevation_m": 410,
+      "lodging_cost": 60,
+      "water": true
+    },
+    {
+      "name": "Pine Ridge Pass",
+      "km": 26,
+      "elevation_m": 780,
+      "lodging_cost": 48,
+      "water": false
+    },
+    {
+      "name": "River Ford Village",
+      "km": 15,
+      "elevation_m": 180,
+      "lodging_cost": 52,
+      "water": true
+    },
+    {
+      "name": "Abbey of the Bells",
+      "km": 20,
+      "elevation_m": 350,
+      "lodging_cost": 65,
+      "water": true
+    },
+    {
+      "name": "Summit Sanctuary",
+      "km": 12,
+      "elevation_m": 620,
+      "lodging_cost": 0,
+      "water": true
+    }
+  ]
+}
